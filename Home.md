@@ -1,4 +1,4 @@
 Kuhomon indoor monitor project
 
-
-[[**RU** Проверенные комплектующие и магазины]] 
+[[Blynk application QR code]]
+[[RU Проверенные комплектующие и магазины]] 
